@@ -1,0 +1,5 @@
+﻿Predictor,Coefficient (β),Robust SE,t,p-value,95% CI,Significance
+Age,0.0211,0.0045,4.644,<0.001,0.012 to 0.03,*** Highly significant (p < 0.001)
+Household income decile,0.1389,0.0237,5.856,<0.001,0.092 to 0.185,*** Highly significant (p < 0.001)
+Satisfaction with economy,0.2262,0.0411,5.497,<0.001,0.145 to 0.307,*** Highly significant (p < 0.001)
+Satisfaction with education,0.1041,0.0373,2.791,0.005,0.031 to 0.177,** Significant (p < 0.01)

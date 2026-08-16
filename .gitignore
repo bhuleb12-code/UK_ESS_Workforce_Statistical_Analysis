@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tableau temporary / lock files
+*.twb~
+*.tfl~
+*.tmp
+*.lock
+
+# Operating system
+Thumbs.db
+.DS_Store
+
+# Excel temporary files
+~$*.xlsx
+
+# PSPP temporary files
+*.autosave
+
+# Logs
+*.log
+
+# Raw source data
+01_Raw_Data/
+
+# Tableau temporary/recovery files
+*.twbr
+~*.twbr

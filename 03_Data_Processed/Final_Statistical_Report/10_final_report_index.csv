@@ -1,0 +1,10 @@
+Section,File,Description,Status,Rows,Columns
+Final Regression Analysis,01_final_regression_table.csv,"Final Model 4 regression coefficients, HC3 robust standard errors, p-values and confidence intervals",AVAILABLE,10,7
+Model Comparison,02_model_comparison.csv,Comparison of Models 1 to 4 using R-squared and adjusted R-squared,AVAILABLE,4,6
+Regression Diagnostics,03_regression_diagnostics.csv,"Residual normality, heteroskedasticity, multicollinearity and influential observation diagnostics",AVAILABLE,14,2
+Regression Interpretation,04_regression_interpretation.csv,Interpretation and statistical classification of the final model predictors,AVAILABLE,10,8
+Final Model Summary,05_final_model_summary.csv,Core characteristics of the final regression model,AVAILABLE,7,2
+Significant Predictors,06_significant_predictors.csv,Predictors statistically significant at the 5% level or stronger,AVAILABLE,4,7
+Non-Significant Predictors,07_non_significant_predictors.csv,Predictors without statistically significant evidence of association,AVAILABLE,4,7
+Marginal Predictors,08_marginally_significant_predictors.csv,Predictors showing marginal statistical evidence at the 10% level,AVAILABLE,2,7
+Executive Findings,09_executive_findings.csv,Executive-level interpretation of the statistical findings,AVAILABLE,11,3

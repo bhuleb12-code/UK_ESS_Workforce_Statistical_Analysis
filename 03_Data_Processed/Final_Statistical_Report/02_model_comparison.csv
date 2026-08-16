@@ -1,0 +1,5 @@
+﻿Model,N,R_squared,Adjusted_R_squared,R_squared_change,Adjusted_R_squared_change
+Model 1 - Demographic,1536,0.01375,0.011819,,
+Model 2 - Economic and Work,1097,0.065886,0.060744,0.052136,0.0489249999999999
+Model 3 - Institutional Satisfaction,1479,0.133847,0.131497,0.067961,0.070753
+Model 4 - Full Core Model,987,0.185886,0.177545,0.052039,0.046048

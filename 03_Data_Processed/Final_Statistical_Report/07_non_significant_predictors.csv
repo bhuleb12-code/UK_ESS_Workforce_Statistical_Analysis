@@ -1,0 +1,5 @@
+﻿Predictor,Coefficient (β),Robust SE,t,p-value,95% CI,Significance
+Years of education,-0.001,0.0182,-0.056,0.955,-0.037 to 0.035,Not statistically significant
+Employed,0.1489,0.1713,0.869,0.385,-0.187 to 0.485,Not statistically significant
+Weekly work hours,-0.006,0.0047,-1.293,0.196,-0.015 to 0.003,Not statistically significant
+Satisfaction with democracy,0.008,0.034,0.236,0.814,-0.059 to 0.075,Not statistically significant

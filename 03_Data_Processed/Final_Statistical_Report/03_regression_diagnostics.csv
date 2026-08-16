@@ -1,0 +1,15 @@
+﻿Diagnostic,Value
+Sample_Size,987.0
+R_squared,0.1858864521610626
+Adjusted_R_squared,0.1775451248266472
+Jarque_Bera_Statistic,67.81631934603209
+Jarque_Bera_p_value,1.8787688999623407e-15
+Skewness,-0.5741724222541483
+Kurtosis,3.5747461700090053
+Breusch_Pagan_LM,82.1817663763867
+Breusch_Pagan_p_value,1.87289355631466e-13
+Maximum_VIF,2.4822831635888885
+Maximum_Cooks_Distance,0.0359974087167568
+Cooks_Distance_Threshold,0.0040526849037487
+Influential_Observations,59.0
+Extreme_Standardized_Residuals,7.0

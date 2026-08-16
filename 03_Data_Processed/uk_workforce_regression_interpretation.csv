@@ -1,0 +1,11 @@
+Predictor,Coefficient (β),Robust SE,t,p-value,95% CI,Significance,Significance_Category
+Age,0.0211,0.0045,4.644,<0.001,0.012 to 0.03,*** Highly significant (p < 0.001),Highly significant (p < 0.001)
+Female,0.2127,0.1239,1.718,0.086,-0.03 to 0.456,† Marginal significance (p < 0.10),Marginal significance (p < 0.10)
+Years of education,-0.001,0.0182,-0.056,0.955,-0.037 to 0.035,Not statistically significant,Not statistically significant
+Household income decile,0.1389,0.0237,5.856,<0.001,0.092 to 0.185,*** Highly significant (p < 0.001),Highly significant (p < 0.001)
+Employed,0.1489,0.1713,0.869,0.385,-0.187 to 0.485,Not statistically significant,Not statistically significant
+Weekly work hours,-0.006,0.0047,-1.293,0.196,-0.015 to 0.003,Not statistically significant,Not statistically significant
+Satisfaction with economy,0.2262,0.0411,5.497,<0.001,0.145 to 0.307,*** Highly significant (p < 0.001),Highly significant (p < 0.001)
+Satisfaction with government,0.0714,0.0384,1.86,0.063,-0.004 to 0.147,† Marginal significance (p < 0.10),Marginal significance (p < 0.10)
+Satisfaction with democracy,0.008,0.034,0.236,0.814,-0.059 to 0.075,Not statistically significant,Not statistically significant
+Satisfaction with education,0.1041,0.0373,2.791,0.005,0.031 to 0.177,** Significant (p < 0.01),Significant (p < 0.01)
